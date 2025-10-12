@@ -7,27 +7,34 @@ O HTML e o CSS foram fornecidos pelo curso, foco principal no **JavaScript**, se
 
 O repositório possui **4 versões** do jogo:
 
-v0/ → Versão inicial
-v1/ → Ajustes e melhorias no JS
-v2/ → Funcionalidades extras
+v0/ → Versão primitiva
+
+v1/ → Comparar chute
+
+v2/ → Contar tentativas
+
 v3/ → Versão final
 
 ## Como executar o jogo
 
 1. Baixe ou clone este repositório
-2. Entre na pasta da versão que quiser testar, por exemplo: cd v3
+2. Entre na pasta da versão que quiser testar, por exemplo: cd numSecretoV3
 3. Abra o arquivo index.html .
 
 **Observações**
-Modificações além do apresentado pelo curso estão comentadas no código.
+
+Algumas modificações além do apresentado pelo curso estão comentadas no código.
 
 O foco principal foi o JavaScript.
 
 ## Tecnologias usadas
 HTML5
+
 CSS3
+
 JavaScript (DOM, lógica de jogo)
 
 ## Créditos
 Material base e layout: Alura [Lógica de programação: explore funções e listas]
+
 Desenvolvimento e ajustes em JS: Ana Claudino
