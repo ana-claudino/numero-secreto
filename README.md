@@ -7,13 +7,13 @@ O HTML e o CSS foram fornecidos pelo curso, foco principal no **JavaScript**, se
 
 O repositório possui **4 versões** do jogo:
 
-v0/ → Versão primitiva
+numSecretoV0/ → Versão primitiva
 
-v1/ → Comparar chute
+numSecretoV1/ → Comparar chute
 
-v2/ → Contar tentativas
+vnumSecretoV2/ → Contar tentativas
 
-v3/ → Versão final
+numSecretoV3/ → Versão final
 
 ## Como executar o jogo
 
