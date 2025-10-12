@@ -11,7 +11,7 @@ numSecretoV0/ → Versão primitiva
 
 numSecretoV1/ → Comparar chute
 
-vnumSecretoV2/ → Contar tentativas
+numSecretoV2/ → Contar tentativas
 
 numSecretoV3/ → Versão final
 
